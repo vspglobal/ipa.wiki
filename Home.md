@@ -1,1 +1,1 @@
-Documentation is available in the [README](README.md)
+Documentation is available in the [README](../README.md)

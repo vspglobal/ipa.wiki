@@ -1,1 +1,1 @@
-Documentation is available in the [README](../blob/master/README.md)
+Documentation is available in the [README](../)

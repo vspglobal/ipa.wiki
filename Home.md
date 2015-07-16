@@ -1,1 +1,1 @@
-Welcome to the ipa wiki!
+Documentation is available in the [README](README.md)
